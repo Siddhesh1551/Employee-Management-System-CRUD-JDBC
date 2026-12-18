@@ -13,7 +13,7 @@ public class DatabaseOperation {
 	private static String databaseUrl="jdbc:mysql://localhost:3306/";
 	private static String databaseName="employee_db";
 	private static String databaseUsername="root";
-	private static String databasePassword="mysql24";
+	private static String databasePassword="your_database_password";
 	private static Connection connection=null;
 	private static Statement statement=null;
 	private static ResultSet resultSet=null;
